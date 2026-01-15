@@ -1,0 +1,24 @@
+# Ignore vscode
+.vscode/
+# Ignore python cache
+__pycache__/
+# Ignore python virtual environment
+env/
+# Ignore python compiled files
+*.pyc
+# Ignore build directory
+build/
+# Ignore all files in the build directory
+build/*
+# Ignore local environment folder env
+env/
+# Ignore all files in the env directory
+env/*
+# Ignore libvx files
+# Ignore dist
+dist/*
+venv
+test_1.ipynb
+.idea/
+.pypirc
+
